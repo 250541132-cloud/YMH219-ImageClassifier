@@ -26,7 +26,7 @@ public class ImageClassifierService : IDisposable
 
         // Score dizisindeki sıraya karşılık gelen sınıf adlarını al
         var slotNames = default(VBuffer<ReadOnlyMemory<char>>);
-        _engine.OutputSchema["Score"].Annotations.GetSlotNames(ref slotNames);
+        _engine.OutputSchema["Score"].Annotations.GetValue("SlotNames", ref slotNames);
         _labels = slotNames.DenseValues().Select(l => l.ToString()).ToArray();
     }
 
