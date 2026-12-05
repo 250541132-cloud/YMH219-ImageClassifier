@@ -275,7 +275,13 @@ public partial class Form1 : Form
                 Log($"{Path.GetFileName(r.ImagePath)} → {r.PredictedLabel} (%{r.Confidence * 100:F1})");
 
             Log($"Toplu tahmin bitti: {results.Count} başarılı, {errors} hatalı.");
-            if (_batchResults.Count > 0) ShowResult(_batchResults[^1]);
+
+            // Son tahmin edilen görseli ve sonucunu birlikte göster
+            if (_batchResults.Count > 0)
+            {
+                ShowResult(_batchResults[^1]);
+                ShowImage(_batchResults[^1].ImagePath);
+            }
         }
         catch (Exception ex)
         {
