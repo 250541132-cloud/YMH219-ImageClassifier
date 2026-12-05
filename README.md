@@ -28,8 +28,20 @@ ML.NET ile seçilen görüntünün Kedi mi Köpek mi olduğunu tahmin eden Windo
 - Hatalı dosya ve model için hata yönetimi
 
 ## Ekran Görüntüleri
-![Tahmin](docs/ekran1.png)
+
+### 1. Tek görüntü tahmini
+Seçilen görsel PictureBox'ta gösterilir. Tahmin edilen etiket, güven skoru ve tüm sınıfların skorları sağda listelenir.
+
+![Tek görüntü tahmini](docs/ekran1.png)
+
+### 2. Klasördeki görüntülerin toplu tahmini
+Bir klasördeki tüm görseller tahmin edilir (20 görselde 20 doğru tahmin). Sonuçlar log'da listelenir ve CSV olarak kaydedilebilir.
+
 ![Toplu tahmin](docs/ekran2.png)
+
+### 3. Hata yönetimi
+Model bulunamadığında uygulama çökmez, kullanıcıya uyarı gösterir.
+
 ![Hata yönetimi](docs/ekran3.png)
 
 ## Bilinen Sınırlamalar
