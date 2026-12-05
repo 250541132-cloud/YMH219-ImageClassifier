@@ -67,7 +67,7 @@ public class ModelTrainer
             FeatureColumnName = "Image",
             LabelColumnName = "LabelAsKey",
             ValidationSet = validSet,
-            Arch = ImageClassificationTrainer.Architecture.ResnetV2101,
+            Arch = ImageClassificationTrainer.Architecture.MobilenetV2,
             Epoch = 30,
             BatchSize = 10,
             LearningRate = 0.01f,
